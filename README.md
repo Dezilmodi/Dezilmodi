@@ -1,16 +1,4 @@
-## Hi there 👋
-
-<!--
-**Dezilmodi/Dezilmodi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...# 💫 About Me:
+# 💫 About Me:
 Hi there. I'm Dezil👋<br>🌱 I’m currently learning Deep Learning & Financial Computing<br><br>👯 I’m looking to collaborate on Machine learning, AI projects, Finance Projects<br><br>🤝 I’m looking for help with Summer 2026 Internships / Full time Job in United States of America.<br><br>🌌 Ask me about anything, I am happy to help :)<br><br>😄 Pronouns: He/Him<br><br>💬 Ask me about scikit-learn,Pandas,Numpy,Matplotlib<br><br>📫 How to reach me dezilmodi2401@gmail.com<br><br>⚡ Hobbies: I play Cricket and I love to trekking 🧗 and exploring new things 🪂.<br><br>📈 I'm looking for:<br>Machine Learning Engineering, Data Science roles<br>Opportunities to work on cutting-edge ML systems
 
 
@@ -37,6 +25,3 @@ Hi there. I'm Dezil👋<br>🌱 I’m currently learning Deep Learning & Financi
 [![](https://visitcount.itsvg.in/api?id=Dezilmodi&icon=2&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
